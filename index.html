@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bien Carlo Allen Tatel - Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Dark Mode Button -->
+    <button id="darkModeBtn" onclick="toggleDarkMode()">🌙</button>
+
+    <!-- Header -->
+    <header>
+
+        <div class="profile">
+            <img src= "profile.jpg" alt="My Picture">
+        </div>
+
+        <div class="header-text">
+            <h1>Bien Carlo Allen Tatel</h1>
+            <p>BS Computer Science Student</p>
+        </div>
+
+    </header>
+
+    <!-- Navigation Buttons -->
+    <nav>
+
+        <button data-section="home" onclick="goToSection('home')"><b>Home</b></button>
+
+        <button data-section="about" onclick="goToSection('about')"><b>About Me</b></button>
+
+        <button data-section="projects" onclick="goToSection('projects')"><b>My Projects</b></button>
+
+        <button data-section="achievements" onclick="goToSection('achievements')"><b>Achievements</b></button>
+
+        <button data-section="contact" onclick="goToSection('contact')"><b>Contact</b></button>
+
+    </nav>
+
+    <!-- Home -->
+    <section id="home" class="home">
+
+        <h2>Short Info</h2>
+        <p>
+            Hello! My name is <b>Bien Carlo Allen Tatel</b>.
+            I am a currently taking <b>Bachelor of Science in Computer Science</b>.
+        </p>
+
+        <p>
+            This website is my simple student portfolio project where
+            I can share my information about myself, my skills,
+            my interests, my projects,my hobbies and my achievements.
+        </p>
+
+        <a class="resume-btn" href="resume.pdf" download="Tatel_Resume.pdf" target="_blank">📄 Download Resume</a>
+
+    </section>
+
+    <!-- About Me -->
+    <section id="about">
+
+        <h2>About Me</h2>
+
+        <p>
+            Hello! I am Bien Carlo Allen Tatel, a 19-year-old
+            Computer Science student. I am interested in computers, anime, games,
+            programming, and technology.
+        </p>
+
+        <h3>My Information</h3>
+
+        <p><b>Name:</b> Bien Carlo Allen Tatel</p>
+
+        <p><b>Age:</b> 19</p>
+
+        <p><b>Status:</b> Student</p>
+
+        <p>
+            <b>Course:</b> Bachelor of Science in Computer Science
+        </p>
+
+        <h3>My Skills</h3>
+
+            <div class="skill"><span>Basic C++ Programming</span><div class="bar"><div class="fill" data-level="60"></div></div></div>
+            <div class="skill"><span>Basic HTML Structures</span><div class="bar"><div class="fill" data-level="70"></div></div></div>
+            <div class="skill"><span>Basic CSS Designing</span><div class="bar"><div class="fill" data-level="65"></div></div></div>
+            <div class="skill"><span>Basic JavaScript Functions</span><div class="bar"><div class="fill" data-level="50"></div></div></div>
+            <div class="skill"><span>Problem Solving (Still Learning)</span><div class="bar"><div class="fill" data-level="55"></div></div></div>
+            <div class="skill"><span>Basic Computer Skills</span><div class="bar"><div class="fill" data-level="80"></div></div></div>
+
+        <h3>My Interests</h3>
+
+        <p>
+            I am interested in programming, web development,
+            computers, technology, I love to watch anime, Read Manga and Novels,
+            I also like to play Competitive games, and learning new programming
+            languages.
+        </p>
+
+        <h3>My Experience</h3>
+
+        <p>
+            As a Computer Science student, I have created simple
+            programming activities and projects using C++,
+            HTML, CSS, and JavaScript like this student portfolio.
+        </p>
+
+        <p>
+            I am still learning and improving my programming
+            skills through school activities, coding in home and personal practice.
+        </p>
+
+        <h3>My Strengths</h3>
+
+        <ul>
+            <li>I am willing to learn new things.</li>
+            <li>I do not easily give up. (mada mada)</li>
+            <li>I will try my best to finish my tasks.</li>
+            <li>I am patient when learning difficult topics.</li>
+            <li>I won't stop until a get the task</li>
+            <li>Her Smile</li>
+        </ul>
+
+        <h3>My Weaknesses</h3>
+
+        <ul>
+            <li>I overthink problems.</li>
+            <li>I need more time to understand difficult topics.</li>
+            <li>I am still improving my programming skills.</li>
+            <li>Neck Kisses</li>
+            <li>Jealousy</li>
+            <li>Takot sa Ipis, Lalo pag lumilipad</li>
+        </ul>
+
+        <h3>My Hobbies</h3>
+
+        <ul>
+            <li>Playing online games <button class="more-btn" onclick="toggleMore(this)">See more</button><p class="more-text">I play online games to relax and have fun, I play online games like, Mobile Legends, Genshin Impact, Tekken, Chess, Magic Chess, Minecraft, Valorant and Clash of Clans.</p></li>
+            <li>Listening to music <button class="more-btn" onclick="toggleMore(this)">See more</button><p class="more-text">I love to listen in musics because it helps me to relax, I listen to Rap songs, Love songs and Anime Song.</p></li>
+            <li>Watching Animes <button class="more-btn" onclick="toggleMore(this)">See more</button><p class="more-text">I mostly watch anime genres like Romcom, Reincarnation, as long it is anime I'm willing to watch it..</p></li>
+            <li>Watch Youtube Tutorials About coding <button class="more-btn" onclick="toggleMore(this)">See more</button><p class="more-text">I learn from watching to Bro Code, Doji Creates and many more, then I practice them on my own.</p></li>
+            <li>Spending time with friends</li>
+            <li>Slepping</li>
+        </ul>
+
+    </section>
+
+    <!-- Projects -->
+    <section id="projects">
+
+        <h2>My Projects</h2>
+
+        <div class="filters">
+            <button class="tab-btn active" onclick="filterProjects('all',this)">All</button>
+            <button class="tab-btn" onclick="filterProjects('web',this)">Web</button>
+            <button class="tab-btn" onclick="filterProjects('cpp',this)">C++</button>
+            <button class="tab-btn" onclick="filterProjects('java',this)">Java</button>
+        </div>
+
+        <div class="project" id="proj-portfolio" data-cat="web">
+            <h3>1. Student Portfolio</h3>
+            <p>A simple personal portfolio website made using HTML, CSS, and JavaScript.</p>
+            <div class="tabs"><button class="tab-btn" onclick="showCode('portfolio','html',this)">HTML Codes</button><button class="tab-btn" onclick="showCode('portfolio','css',this)">CSS Design</button><button class="tab-btn" onclick="showCode('portfolio','js',this)">JavaScript Codes</button><button class="tab-btn" onclick="downloadCode('portfolio')">⬇ Download</button><button class="tab-btn close-btn" onclick="hideCode('portfolio')">✖ Close</button></div>
+            <div class="code-wrap" id="wrap-portfolio"><button class="copy-btn" onclick="copyCode('portfolio',this)">Copy</button><pre><code id="code-portfolio"></code></pre></div>
+        </div>
+
+        <div class="project" id="proj-calc" data-cat="cpp">
+            <h3>2. Simple Calculator (C++)</h3>
+            <p>A C++ calculator that adds, subtracts, multiplies and divides.</p>
+            <div class="tabs"><button class="tab-btn" onclick="toggleDemo('calc',this)">▶ Live Demo</button><button class="tab-btn" onclick="showCode('calc','cpp',this)">C++ Codes</button><button class="tab-btn" onclick="downloadCode('calc')">⬇ Download</button><button class="tab-btn close-btn" onclick="hideCode('calc')">✖ Close</button></div>
+            <div class="demo" id="demo-calc"></div>
+            <div class="code-wrap" id="wrap-calc"><button class="copy-btn" onclick="copyCode('calc',this)">Copy</button><pre><code id="code-calc"></code></pre></div>
+        </div>
+
+        <div class="project" id="proj-ttt" data-cat="cpp">
+            <h3>3. Tic-Tac-Toe Game (C++)</h3>
+            <p>A simple two-player Tic-Tac-Toe game in the console.</p>
+            <div class="tabs"><button class="tab-btn" onclick="toggleDemo('ttt',this)">▶ Live Demo</button><button class="tab-btn" onclick="showCode('ttt','cpp',this)">C++ Codes</button><button class="tab-btn" onclick="downloadCode('ttt')">⬇ Download</button><button class="tab-btn close-btn" onclick="hideCode('ttt')">✖ Close</button></div>
+            <div class="demo" id="demo-ttt"></div>
+            <div class="code-wrap" id="wrap-ttt"><button class="copy-btn" onclick="copyCode('ttt',this)">Copy</button><pre><code id="code-ttt"></code></pre></div>
+        </div>
+
+        <div class="project" id="proj-atm" data-cat="cpp">
+            <h3>4. Simple ATM (C++)</h3>
+            <p>A simple ATM program with balance check, deposit and withdraw.</p>
+            <div class="tabs"><button class="tab-btn" onclick="toggleDemo('atm',this)">▶ Live Demo</button><button class="tab-btn" onclick="showCode('atm','cpp',this)">C++ Codes</button><button class="tab-btn" onclick="downloadCode('atm')">⬇ Download</button><button class="tab-btn close-btn" onclick="hideCode('atm')">✖ Close</button></div>
+            <div class="demo" id="demo-atm"></div>
+            <div class="code-wrap" id="wrap-atm"><button class="copy-btn" onclick="copyCode('atm',this)">Copy</button><pre><code id="code-atm"></code></pre></div>
+        </div>
+
+        <div class="project" id="proj-java" data-cat="java">
+            <h3>5. Java GUI Project (OOP)</h3>
+            <p>My Farmer Inventory GUI made with Java Swing for my OOP class my group mate is Mr. Aaron Alinea.</p>
+             <div class="java">
+            <img src= "preview.png" alt="My Picture">
+        </div>
+           
+        </div>
+
+    </section>
+
+    <!-- Achievements -->
+    <section id="achievements">
+
+        <h2>My Achievements in Life</h2>
+
+        <ul>
+
+            <li>
+                Completed programming activities in C++.
+            </li>
+
+            <li>
+                Learned the basics of HTML and CSS.
+            </li>
+
+            <li>
+                Created a my personal student portfolio website.
+            </li>
+
+            <li>
+             Being Strong in Life, Staying strong despite growing up without both parents beside me.
+            </li>
+
+            <li>
+                Becoming Independent, Learning how to handle things on my own without always depending on others.
+            </li>
+
+            <li>
+                Overcoming Challenges, Facing life's difficulties and finding the courage to keep moving forward.
+            </li>
+
+            <li>
+                Not Giving Up on Myself, Believing that I can still achieve something meaningful in life despite my circumstances.
+            </li>
+
+            <li>
+                Remember: Achievements don't always need certificates or awards. Some of the greatest achievements are the personal battles you overcome and the person you become along the way.
+            </li>
+        </ul>
+
+        <div>
+            <h1>
+                Motto In Life</h1>
+            <h2>
+            I belive that if you don't make mistakes you'll never learn,
+            so make more mistakes and learn from it.
+            </h2>
+        </div>
+
+    </section>
+
+    <!-- Contact -->
+    <section id="contact">
+
+        <h2>Contact Me</h2>
+
+        <h3>
+            If you want to contact me, you can use the following information
+            below.
+        </h3>
+
+        <div class="socials"><a href="https://www.facebook.com/share/1CByHS1qwn/" target="_blank" title="Facebook" aria-label="Facebook"><svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor"><path d="M24 12.07C24 5.4 18.63 0 12 0S0 5.4 0 12.07C0 18.1 4.39 23.1 10.13 24v-8.44H7.08v-3.49h3.05V9.41c0-3.02 1.8-4.69 4.54-4.69 1.31 0 2.69.24 2.69.24v2.97h-1.52c-1.5 0-1.96.93-1.96 1.88v2.26h3.33l-.53 3.49h-2.8V24C19.61 23.1 24 18.1 24 12.07z"/></svg></a>
+            <a href="https://www.tiktok.com/@lel3nzz?is_from_webapp=1&sender_device=pc" target="_blank" title="TikTok" aria-label="TikTok"><svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor"><path d="M16.6 0h-3.3v16.3a2.9 2.9 0 1 1-2.9-2.9c.3 0 .6 0 .9.1V10a6.3 6.3 0 1 0 5.3 6.2V8.1a8 8 0 0 0 4.7 1.5V6.3A4.8 4.8 0 0 1 16.6 0z"/></svg></a>
+            <a href="https://youtube.com/@allenbiencarlotatel?si=s3xTbgk73mmSdh3q" target="_blank" title="YouTube" aria-label="YouTube"><svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2C0 8.1 0 12 0 12s0 3.9.5 5.8a3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1c.5-1.9.5-5.8.5-5.8s0-3.9-.5-5.8zM9.6 15.6V8.4l6.2 3.6-6.2 3.6z"/></svg></a>
+            <a href="https://github.com/Lenzzzzzzzz" target="_blank" title="GitHub" aria-label="GitHub"><svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor"><path d="M12 .3a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 0-.8.4-1.3.7-1.6-2.7-.3-5.5-1.3-5.5-5.9 0-1.3.5-2.4 1.2-3.2 0-.4-.5-1.6.2-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0c2.3-1.5 3.3-1.2 3.3-1.2.7 1.6.2 2.9.1 3.2.8.8 1.3 1.9 1.3 3.2 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .3"/></svg></a>
+            <a href="mailto:allenbiencarlo@gmail.com" target="_blank" title="Email" aria-label="Email"><svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor"><rect x="2" y="5" width="20" height="14" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M3 7l9 6 9-6" fill="none" stroke="currentColor" stroke-width="2"/></svg></a></div>
+
+        <div class="contact-info">
+
+            <p>
+                <b>Call me maybe:</b>
+                09951119201
+            </p>
+
+            <p>
+                <b>Email:</b>
+                <a href= "mailto:allenbiencarlo@gmail.com">allenbiencarlo@gmail.com</a>
+            </p>
+
+            <p>
+                <b>Facebook acount:</b>
+                <a href= "https://www.facebook.com/share/1CByHS1qwn/"> Allen Bien Carlo Tatel</a>
+
+            </p>
+
+            <p>
+                <b>Tiktok Acount:</b>
+                <a href = "https://www.tiktok.com/@lel3nzz?is_from_webapp=1&sender_device=pc">Kazue</a>
+            </p>
+
+        </div>
+
+    </section>
+
+    <section id="happy">
+
+        <button class="happy-btn" onclick="showGcash()">
+            <h1>Click, To make me Happy</h1>
+        </button>
+
+        <div id="gcashBox">
+            <h3>
+                Thank youuuuuu!
+            </h3>
+            <img src="qr.jpg" alt="My GCash QR Code">
+        </div>
+    </section>
+
+    <!-- Back to Top Button -->
+    <button id="backToTopBtn" onclick="goToTop()">⬆️</button>
+
+    <!-- Footer -->
+    <footer>
+
+        <p>© no copyright 2026 Bien Carlo Allen Tatel</p>
+
+        <p>Student Portfolio</p>
+
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+</html>
